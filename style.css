@@ -1,0 +1,138 @@
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+/* Background */
+
+body{
+    background:#f4f7fc;
+}
+
+/* Navbar */
+
+.navbar{
+    box-shadow:0 2px 10px rgba(0,0,0,0.2);
+}
+
+.navbar h2{
+    font-weight:bold;
+}
+
+/* Dashboard Cards */
+
+.dashboard-card{
+    border:none;
+    border-radius:15px;
+    margin-bottom:20px;
+    transition:0.3s;
+    box-shadow:0 5px 15px rgba(0,0,0,0.15);
+}
+
+.dashboard-card:hover{
+    transform:translateY(-8px);
+    box-shadow:0 10px 20px rgba(0,0,0,0.25);
+}
+
+/* Card Titles */
+
+.dashboard-card h4{
+    font-size:22px;
+    font-weight:600;
+    margin-bottom:15px;
+}
+
+.dashboard-card h2{
+    font-size:35px;
+    color:#198754;
+    font-weight:bold;
+}
+
+/* Notification Card */
+
+.card{
+    border:none;
+    border-radius:15px;
+    box-shadow:0 5px 15px rgba(0,0,0,0.15);
+    margin-bottom:25px;
+}
+
+.card-header{
+    border-radius:15px 15px 0 0 !important;
+    font-weight:bold;
+}
+
+#notificationList{
+    list-style:none;
+    padding-left:0;
+}
+
+#notificationList li{
+    padding:12px;
+    border-bottom:1px solid #ddd;
+    font-size:17px;
+}
+
+#notificationList li:last-child{
+    border-bottom:none;
+}
+
+/* Statistics Table */
+
+.table{
+    text-align:center;
+}
+
+.table th{
+    background:#198754;
+    color:white;
+}
+
+.table td{
+    font-weight:500;
+}
+
+/* Buttons */
+
+.btn{
+    margin:10px;
+    border-radius:8px;
+    padding:10px 20px;
+    font-size:18px;
+    transition:0.3s;
+}
+
+.btn:hover{
+    transform:scale(1.05);
+}
+
+/* Heading */
+
+h3{
+    color:#198754;
+    font-weight:bold;
+}
+
+/* Responsive */
+
+@media(max-width:768px){
+
+.dashboard-card h2{
+    font-size:28px;
+}
+
+.dashboard-card h4{
+    font-size:18px;
+}
+
+.btn{
+    width:100%;
+    margin-bottom:10px;
+}
+
+}
